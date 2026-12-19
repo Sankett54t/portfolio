@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanket Shivaji Patil – Full-Stack Developer</title>
+<meta name="claude:search" content="Dark-first developer portfolio of a computer science student and full-stack developer from Kolhapur, India. Includes a rotating role headline, stats strip, skills, filterable project cards for a live tournament platform and a student management system, and a contact form with copy buttons. Looks like a Linear or Vercel style site with a light mode toggle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090b;--ink:#fafafa;--muted:#a1a1aa;--line:rgba(255,255,255,.1);--glass:rgba(24,24,27,.6);--a1:#10b981;--a2:#06b6d4;--onacc:#04130e;--tag:rgba(255,255,255,.07);--grid:rgba(255,255,255,.045);
+--f:Inter,"Segoe UI",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#fafafa;--ink:#09090b;--muted:#52525b;--line:rgba(0,0,0,.12);--glass:rgba(255,255,255,.75);--a1:#047857;--a2:#0e7490;--onacc:#fff;--tag:rgba(0,0,0,.06);--grid:rgba(0,0,0,.05);color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--f);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:40}
+a{color:inherit}:focus-visible{outline:3px solid var(--a2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--a1);color:var(--onacc);padding:.5rem 1rem;z-index:50}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;height:60px;gap:1rem}
+.logo{font:600 .95rem var(--m);text-decoration:none}.logo b{color:var(--a1)}
+.links{display:flex;align-items:center;gap:.15rem}
+.links a{padding:.4rem .75rem;border-radius:8px;text-decoration:none;color:var(--muted);font-size:.95rem;font-weight:500}
+.links a:hover,.links a.on{color:var(--ink);background:var(--tag)}
+#theme{width:38px;height:38px;border-radius:9px;border:1px solid var(--line);background:var(--tag);color:var(--ink);cursor:pointer;font-size:1rem;margin-left:.3rem}
+.hero{position:relative;padding:clamp(3.5rem,10vw,7rem) 0 clamp(2.5rem,6vw,4rem);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/44px 44px;-webkit-mask:radial-gradient(ellipse 70% 70% at 50% 30%,#000,transparent);mask:radial-gradient(ellipse 70% 70% at 50% 30%,#000,transparent)}
+.hero::after{content:"";position:absolute;width:520px;max-width:90vw;height:320px;left:50%;top:-80px;transform:translateX(-50%);background:radial-gradient(closest-side,color-mix(in srgb,var(--a2) 28%,transparent),transparent);animation:glow 7s ease-in-out infinite alternate}
+@keyframes glow{to{opacity:.55;transform:translateX(-50%) scale(1.15)}}
+.hero .wrap{position:relative;z-index:1}
+.pill{display:inline-flex;gap:.5rem;align-items:center;border:1px solid var(--line);background:var(--glass);border-radius:99px;padding:.35rem .95rem;font-size:.9rem;color:var(--muted)}
+h1{font:800 clamp(2.5rem,8vw,5.2rem)/1.02 var(--f);letter-spacing:-.045em;margin:1.3rem 0 .8rem}
+.grad{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.head{font:600 clamp(1.15rem,3vw,1.6rem)/1.3 var(--f);margin:0 0 .6rem}
+.type{font:500 1.05rem var(--m);color:var(--a2);min-height:1.7em;margin:0 0 1rem}
+.type::after{content:"▍";margin-left:2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.sub{max-width:62ch;color:var(--muted);margin:0 0 2rem}
+.row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.25rem;border-radius:10px;border:1px solid var(--line);background:var(--tag);color:var(--ink);font:500 .98rem var(--f);text-decoration:none;cursor:pointer;transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--a2)}
+.btn.pri{background:linear-gradient(90deg,var(--a1),var(--a2));color:var(--onacc);border:0;font-weight:600}
+.soc{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.soc a{display:inline-flex;gap:.5rem;align-items:center;padding:.4rem .8rem;border-radius:8px;border:1px solid var(--line);text-decoration:none;color:var(--muted);font-size:.92rem}
+.soc a:hover{color:var(--ink);border-color:var(--a1)}.soc i{font:600 .78rem var(--m);font-style:normal;color:var(--a1)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:2.5rem}
+.stat{background:var(--bg);padding:1.2rem 1rem}
+.stat b{display:block;font:800 clamp(1.6rem,4vw,2.2rem)/1.1 var(--f);letter-spacing:-.03em}
+.stat span{color:var(--muted);font-size:.9rem}
+section{padding:clamp(3rem,7vw,5rem) 0}
+h2{font:800 clamp(1.8rem,4vw,2.5rem)/1.1 var(--f);letter-spacing:-.03em;margin:0 0 1.6rem}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:1.4rem;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.two{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.glass h3{font:700 1.12rem var(--f);margin:0 0 .6rem}.glass p{margin:0 0 .6rem;color:var(--muted)}
+.edu small{font:500 .85rem var(--m);color:var(--a1)}
+.chips,.tags{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;list-style:none}
+.chips li,.tags li{background:var(--tag);border-radius:6px;padding:.15rem .65rem;font-size:.9rem}
+.tags li{font:500 .8rem var(--m);color:var(--a2)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tab{padding:.45rem 1rem;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--muted);font:500 .92rem var(--f);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.proj{display:flex;flex-direction:column;gap:.8rem}
+.proj[hidden]{display:none}
+.proj ul.pts{margin:0;padding-left:1.1rem;color:var(--muted)}.pts li{margin:.35rem 0}
+.live{font:600 .75rem var(--m);color:var(--a1)}
+.lnk{align-self:flex-start;color:var(--a2);font-weight:500;text-underline-offset:3px}
+.cgrid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.item{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.item small{display:block;color:var(--muted)}.item span{overflow-wrap:anywhere}
+.cp{padding:.3rem .7rem;font-size:.85rem;border-radius:8px;border:1px solid var(--line);background:var(--tag);color:var(--ink);cursor:pointer;flex:none}
+form{display:grid;gap:1rem}label{display:grid;gap:.35rem;font-weight:500}
+input,textarea{font:inherit;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;background:var(--tag);color:var(--ink);width:100%}
+textarea{min-height:130px;resize:vertical}
+.err{color:#f87171;font-size:.88rem;min-height:1.2em;font-weight:400}
+:root[data-theme="light"] .err{color:#b91c1c}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#f87171}
+.ok{display:none;margin-top:1rem;padding:1rem;border-radius:10px;border:1px solid var(--a1)}.ok.show{display:block}
+#toast{position:fixed;left:50%;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:.6rem 1.1rem;border-radius:10px;font-weight:500;opacity:0;pointer-events:none;transition:.25s;z-index:60}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.92rem}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.js .rv.in{opacity:1;transform:none}
+@media (max-width:680px){.logo{display:none}.links a{padding:.4rem .5rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero::after,.type::after{animation:none}.js .rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav aria-label="Primary">
+<a class="logo" href="#top"><b>&gt;</b> sanket.dev</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<button id="theme" type="button" aria-label="Switch to light theme" title="Toggle theme">☀</button></div>
+</nav></div></header>
+
+<main id="main">
+<div class="hero" id="top"><div class="wrap">
+<span class="pill">🟢 Open for Software Development Internships</span>
+<h1>Sanket Shivaji Patil</h1>
+<p class="head grad">B.Sc. Computer Science Student &amp; Full-Stack Developer</p>
+<p class="type" aria-live="off" id="type">Full-Stack Web Developer</p>
+<p class="sub">Building live database-driven web applications, production tournament platforms, and clean backend systems from Kolhapur, Maharashtra.</p>
+<div class="row"><a class="btn pri" href="#projects">Explore Projects</a><a class="btn" href="#contact">Get in Touch</a></div>
+<div class="soc">
+<a href="https://github.com/Sankett54t/" target="_blank" rel="noopener"><i>GH</i>GitHub</a>
+<a href="https://www.linkedin.com/in/sanket-patil-408174340/" target="_blank" rel="noopener"><i>in</i>LinkedIn</a>
+<a href="https://x.com/sankyaaaaaaaaaa" target="_blank" rel="noopener"><i>X</i>@sankyaaaaaaaaaa</a>
+<a href="mailto:patilsanket0517@gmail.com"><i>@</i>patilsanket0517@gmail.com</a>
+</div>
+<div class="stats" role="list">
+<div class="stat" role="listitem"><b>30+</b><span>Teams on Kolhapur11</span></div>
+<div class="stat" role="listitem"><b>130+</b><span>Players managed live</span></div>
+<div class="stat" role="listitem"><b>8.0–8.5</b><span>CGPA (B.Sc. CS, 3rd year)</span></div>
+<div class="stat" role="listitem"><b>2+</b><span>Live deployed platforms</span></div>
+</div>
+</div></div>
+
+<section id="about"><div class="wrap rv">
+<h2>About &amp; education</h2>
+<div class="two">
+<div class="glass"><h3>Engineering, end to end</h3>
+<p>I design normalized relational MySQL schemas, build full-stack web apps, and deploy them for real users. My student management system runs on Render, and Kolhapur11 is a production tournament platform used by dozens of teams.</p>
+<ul class="chips"><li>Quick Learning</li><li>Problem Solving</li><li>Teamwork</li><li>Communication</li><li>Adaptability</li></ul></div>
+<div class="glass edu"><small>EDUCATION</small><h3>B.Sc. Computer Science (3rd Year)</h3>
+<p>Vivekanand College (Empowered Autonomous), Kolhapur</p><p>CGPA: around 8.0–8.5</p></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap rv">
+<h2>Technical skills</h2>
+<div class="grid">
+<div class="glass"><h3>Languages</h3><ul class="chips"><li>Java</li><li>Python</li><li>C</li><li>C++</li><li>JavaScript</li><li>SQL</li></ul></div>
+<div class="glass"><h3>Web &amp; deployment</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Full-stack web deployment</li><li>Render cloud hosting</li></ul></div>
+<div class="glass"><h3>Database &amp; CS</h3><ul class="chips"><li>MySQL (schema design, normalization, foreign keys, queries)</li><li>OOP</li><li>Data Structures</li><li>DBMS</li><li>Algorithms</li></ul></div>
+<div class="glass"><h3>Tools</h3><ul class="chips"><li>MySQL Workbench</li><li>Git/GitHub</li><li>VS Code</li><li>MS Office</li><li>Excel</li></ul></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap rv">
+<h2>Projects</h2>
+<div class="tabs" role="tablist" aria-label="Filter projects">
+<button class="tab" role="tab" aria-selected="true" data-f="all">All</button>
+<button class="tab" role="tab" aria-selected="false" data-f="live">Live Production</button>
+<button class="tab" role="tab" aria-selected="false" data-f="web">Web / Full-Stack</button>
+<button class="tab" role="tab" aria-selected="false" data-f="desktop">Desktop / Python</button>
+</div>
+<div class="grid" id="plist">
+<article class="glass proj" data-c="live web"><span class="live">● LIVE PRODUCTION</span><h3>Kolhapur11</h3>
+<ul class="tags"><li>Full-Stack</li><li>Tournament platform</li><li>AI assistant</li></ul>
+<ul class="pts"><li>Production tournament management platform supporting 30+ teams and 130+ players.</li><li>Match fixtures, automated league standings, points tables, and top-scorer leaderboards.</li><li>Multi-role registration and workflows for organizers and teams, friendly-match challenges, community announcements, and an integrated AI assistant (Kolhapur11 AI).</li></ul>
+<a class="lnk" href="https://kolhapur11.com/" target="_blank" rel="noopener">Visit kolhapur11.com (opens in a new tab)</a></article>
+
+<article class="glass proj" data-c="live web"><span class="live">● LIVE ON RENDER</span><h3>Student Task Manager &amp; Management System</h3>
+<ul class="tags"><li>MySQL</li><li>Full-Stack</li><li>Cloud deployment</li></ul>
+<ul class="pts"><li>Full-stack app backed by a normalized MySQL database (student_task_manager) with primary and foreign key constraints across students, daily attendance, tasks, and task submissions.</li><li>Supports student record administration, attendance tracking, and task grading workflows.</li></ul>
+<a class="lnk" href="https://student-task-manager-bsna.onrender.com/" target="_blank" rel="noopener">Open live app (opens in a new tab)</a></article>
+
+<article class="glass proj" data-c="desktop"><h3>Python GUI Calculator</h3>
+<ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+<ul class="pts"><li>Desktop GUI calculator with input validation and error handling for arithmetic operations.</li></ul>
+<a class="lnk" href="https://github.com/Sankett54t/" target="_blank" rel="noopener">View on GitHub (opens in a new tab)</a></article>
+
+<article class="glass proj" data-c="web"><h3>Portfolio Website (Responsive Web)</h3>
+<ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+<ul class="pts"><li>Responsive personal web presence built with semantic HTML, structured CSS layouts, and interactive JavaScript components.</li></ul>
+<a class="lnk" href="https://github.com/Sankett54t/" target="_blank" rel="noopener">View on GitHub (opens in a new tab)</a></article>
+</div></div></section>
+
+<section id="contact"><div class="wrap rv">
+<h2>Contact</h2>
+<div class="cgrid">
+<div>
+<div class="item"><span><small>Email</small><a href="mailto:patilsanket0517@gmail.com">patilsanket0517@gmail.com</a></span><button class="cp" type="button" data-copy="patilsanket0517@gmail.com" data-what="Email">Copy</button></div>
+<div class="item"><span><small>Phone</small><a href="tel:+917666612661">+91 7666612661</a></span><button class="cp" type="button" data-copy="+91 7666612661" data-what="Phone number">Copy</button></div>
+<div class="item"><span><small>Location</small>Kolhapur, Maharashtra</span></div>
+<div class="item"><span><small>GitHub</small><a href="https://github.com/Sankett54t/" target="_blank" rel="noopener">github.com/Sankett54t</a></span></div>
+<div class="item"><span><small>LinkedIn</small><a href="https://www.linkedin.com/in/sanket-patil-408174340/" target="_blank" rel="noopener">linkedin.com/in/sanket-patil-408174340</a></span></div>
+<div class="item"><span><small>X</small><a href="https://x.com/sankyaaaaaaaaaa" target="_blank" rel="noopener">@sankyaaaaaaaaaa</a></span></div>
+</div>
+<div class="glass">
+<form id="form" novalidate>
+<label for="name">Name<input id="name" autocomplete="name" aria-describedby="e-name"><span class="err" id="e-name"></span></label>
+<label for="email">Email<input id="email" type="email" autocomplete="email" aria-describedby="e-email"><span class="err" id="e-email"></span></label>
+<label for="msg">Message<textarea id="msg" aria-describedby="e-msg"></textarea><span class="err" id="e-msg"></span></label>
+<button class="btn pri" type="submit">Send message</button>
+</form>
+<div class="ok" id="ok" role="status" aria-live="polite"></div>
+</div></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="yr">2026</span> Sanket Shivaji Patil · Kolhapur, Maharashtra</div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+var root=document.documentElement,$=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+root.classList.add('js');
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* theme */
+var tb=$('#theme');
+function paint(){var l=root.getAttribute('data-theme')==='light';tb.textContent=l?'☾':'☀';tb.setAttribute('aria-label',l?'Switch to dark theme':'Switch to light theme')}
+try{if(localStorage.getItem('theme')==='light')root.setAttribute('data-theme','light')}catch(e){}
+paint();
+tb.addEventListener('click',function(){var l=root.getAttribute('data-theme')==='light';if(l)root.removeAttribute('data-theme');else root.setAttribute('data-theme','light');try{localStorage.setItem('theme',l?'dark':'light')}catch(e){}paint()});
+$('#yr').textContent=new Date().getFullYear();
+/* typing role */
+var roles=['Full-Stack Web Developer','Database Engineer','B.Sc. CS Student'],t=$('#type');
+if(!rm){var ri=0,ci=0,del=false;(function tick(){var w=roles[ri];ci+=del?-1:1;t.textContent=w.slice(0,ci);var d=del?35:75;
+if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=350}setTimeout(tick,d)})()}
+/* reveal */
+var rv=$$('.rv');
+if('IntersectionObserver' in window&&!rm){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});rv.forEach(function(n){io.observe(n)})}else rv.forEach(function(n){n.classList.add('in')});
+/* scroll-spy */
+if('IntersectionObserver' in window){var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){$$('.links a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});$$('section').forEach(function(s){so.observe(s)})}
+/* filters */
+$$('.tab').forEach(function(b){b.addEventListener('click',function(){$$('.tab').forEach(function(x){x.setAttribute('aria-selected',x===b)});var f=b.dataset.f;$$('.proj').forEach(function(p){p.hidden=!(f==='all'||p.dataset.c.split(' ').indexOf(f)>-1)})})});
+/* toast + copy */
+var tm;function toast(m){var el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(tm);tm=setTimeout(function(){el.classList.remove('show')},2200)}
+function legacy(v){var a=document.createElement('textarea');a.value=v;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(a);return ok}
+$$('.cp').forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.copy,w=b.dataset.what;
+function done(ok){toast(ok?w+' copied to clipboard':'Copy failed. Select the text and copy it manually.')}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(function(){done(true)},function(){done(legacy(v))})}else done(legacy(v))})});
+/* form */
+var f=$('#form'),ok=$('#ok');
+function bad(id,m){var el=$('#'+id);$('#e-'+id).textContent=m;el.setAttribute('aria-invalid',m?'true':'false');return !m}
+f.addEventListener('submit',function(ev){ev.preventDefault();
+var n=$('#name').value.trim(),e=$('#email').value.trim(),m=$('#msg').value.trim();
+var a=bad('name',n?'':'Enter your name.'),b=bad('email',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)?'':'Enter a valid email address, like name@example.com.'),c=bad('msg',m.length>=10?'':'Write a message of at least 10 characters.');
+if(!(a&&b&&c)){f.querySelector('[aria-invalid="true"]').focus();return}
+ok.textContent='Thanks, '+n+'. Your email app is opening with your message ready to send.';ok.classList.add('show');
+window.location.href='mailto:patilsanket0517@gmail.com?subject='+encodeURIComponent('Portfolio inquiry from '+n)+'&body='+encodeURIComponent(m+'\n\n— '+n+' ('+e+')');
+f.reset()});
+})();
+</script>
+</body>
+</html>
